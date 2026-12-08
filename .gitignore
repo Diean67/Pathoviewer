@@ -1,0 +1,8 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+slides/*
+!slides/README.md
+.DS_Store
