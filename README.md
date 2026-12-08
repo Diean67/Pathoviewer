@@ -7,6 +7,8 @@ A web viewer for digital pathology slides. It streams DICOM whole-slide images (
 ![S3](https://img.shields.io/badge/S3-RustFS%20%7C%20MinIO%20%7C%20AWS-orange) 
 ![LLM](https://img.shields.io/badge/LLM-OpenAI--compatible%20%7C%20Claude-8a2be2)
 
+![PathoViewer demo: open a slide, zoom into the vessel wall, measure it, draw a region and run H&E stain metrics on it](docs/demo.gif)
+
 > **Status: research prototype.** PathoViewer is built for demonstration and evaluation. It is not a medical device, and nothing it shows, including AI output, is a diagnosis.
 
 ---
@@ -46,7 +48,7 @@ A web viewer for digital pathology slides. It streams DICOM whole-slide images (
 **Requirements:** [Docker Desktop](https://www.docker.com/products/docker-desktop/) (or Docker Engine with Compose v2), about 2 GB of free disk space, and an internet connection on the first start.
 
 ```bash
-git clone <this-repo-url> pathoviewer
+git clone https://github.com/Diean67/Pathoviewer.git pathoviewer
 cd pathoviewer
 cp .env.example .env          # optional: edit settings, see Configuration
 docker compose up --build
